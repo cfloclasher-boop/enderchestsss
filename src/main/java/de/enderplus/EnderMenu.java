@@ -15,7 +15,7 @@ import net.minecraft.world.level.block.Blocks;
 
 public class EnderMenu extends AbstractContainerMenu {
 	// Hier kannst du Preis und Gratis-Slots aendern
-	public static final int FREE = 54;
+	public static final int FREE = 243; // alle Slots gratis
 	public static final int SLOTS_PER_INGOT = 1;
 
 	public static final int PER_PAGE = 81;
